@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para ti ❤️</title>
+
+<style>
+body{
+margin:0;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+img{
+width:300px;
+border-radius:20px;
+animation:latido 2s infinite;
+box-shadow:0 0 30px red;
+}
+
+@keyframes latido{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+</style>
+
+</head>
+
+<body>
+
+<img src="foto.jpg">
+
+<audio autoplay loop>
+<source src="musica.mp3" type="audio/mp3">
+</audio>
+
+</body>
+</html>
